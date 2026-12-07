@@ -2,7 +2,7 @@ import { Star } from "lucide-react";
 import "./Skilllist.css";
 
 const SKILLS = [
-  "App Deveopment",
+  "App Development",
   "Website Design",
   "ICT Training",
   "UI/UX Design",
@@ -13,11 +13,11 @@ const SKILLS = [
 const SkillList = () => {
   return (
     <div className="skill-list-container">
-      <section className="rotate"></section>
+      <div className="rotate" aria-hidden="true" />
       <section className="content">
-        {SKILLS.map((skill, index) => (
-          <div key={index} className="skill-item">
-            <Star /> {skill}
+        {SKILLS.map((skill) => (
+          <div key={skill} className="skill-item">
+            <Star aria-hidden="true" /> {skill}
           </div>
         ))}
       </section>
