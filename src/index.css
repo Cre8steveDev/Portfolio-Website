@@ -1,0 +1,17 @@
+:root {
+  --primary-green: #344c36;
+  --secondary-yellow: #fbb227;
+}
+
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: "Manrope", sans-serif;
+}
+
+
+body {
+  overflow-x: hidden;
+}

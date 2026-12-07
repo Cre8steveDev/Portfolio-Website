@@ -1,0 +1,130 @@
+.hero-section {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  width: min(1154px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+.left-hero,
+.right-hero {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.right-hero {
+  display: flex;
+  justify-content: center;
+}
+
+.right-hero img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.subheadline {
+  width: fit-content;
+  padding: 8px 16px;
+  border: 2px solid black;
+  margin-bottom: 20px;
+}
+
+.hero-title {
+  margin-bottom: 30px;
+  font-size: clamp(38px, 4.7vw, 54px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -1px;
+}
+
+.hero-title span {
+  color: var(--secondary-yellow);
+  font-style: italic;
+  text-decoration: underline;
+}
+
+.hero-description {
+  margin-bottom: 30px;
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 1.5;
+}
+
+.cta-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+.secondary-button {
+  padding: 14px 28px;
+  border: 2px solid var(--primary-green);
+  border-radius: 32px;
+  background-color: transparent;
+  color: var(--primary-green);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+@media (max-width: 960px) {
+  .hero-section {
+    gap: 32px;
+    width: min(100% - 40px, 800px);
+  }
+
+  .hero-title {
+    font-size: clamp(36px, 5vw, 46px);
+  }
+
+  .hero-description {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 700px) {
+  .hero-section {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 30px;
+    width: calc(100% - 32px);
+    padding-top: 24px;
+  }
+
+  .hero-title {
+    max-width: 16ch;
+    margin-bottom: 20px;
+    font-size: clamp(34px, 9vw, 44px);
+  }
+
+  .hero-description {
+    max-width: 56ch;
+    margin-bottom: 24px;
+  }
+
+  .right-hero img {
+    width: min(100%, 480px);
+  }
+}
+
+@media (max-width: 420px) {
+  .hero-section {
+    width: calc(100% - 28px);
+  }
+
+  .subheadline {
+    margin-bottom: 16px;
+  }
+
+  .hero-title {
+    font-size: clamp(32px, 9vw, 38px);
+    letter-spacing: -0.7px;
+  }
+
+  .cta-buttons {
+    align-items: flex-start;
+    gap: 12px;
+  }
+}

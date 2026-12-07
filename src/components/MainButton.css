@@ -1,0 +1,27 @@
+.main-button {
+  border-radius: 32px;
+  border: none;
+  display: flex;
+  gap: 10px;
+  padding: 6px;
+  background-color: var(--secondary-yellow);
+  align-items: center;
+}
+
+.text-left {
+  background-color: var(--primary-green);
+  padding: 16px 30px;
+  color: white;
+  border-radius: 24px;
+  font-size: 15px;
+}
+
+.icon-right {
+  background-color: white;
+  height: 45px;
+  width: 45px;
+  border-radius: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
