@@ -13,6 +13,7 @@ const SKILLS = [
 const SkillList = () => {
   return (
     <div className="skill-list-container">
+      {/* Testing something */}
       <div className="rotate" aria-hidden="true" />
       <section className="content">
         {SKILLS.map((skill) => (
