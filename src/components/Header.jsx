@@ -46,14 +46,14 @@ const Header = () => {
           ))}
           <Link
             className="contact-link mobile-contact-link"
-            href="/#contact"
+            href="/contact"
             onClick={closeMenu}
           >
             Contact Me
           </Link>
         </nav>
 
-        <a className="contact-link desktop-contact-link" href="/#contact">
+        <a className="contact-link desktop-contact-link" href="/contact">
           Contact Me
         </a>
 
